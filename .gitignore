@@ -1,0 +1,17 @@
+# Full solutions, passwords and flags: never commit
+private/
+
+# Secrets
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor junk
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
