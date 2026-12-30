@@ -1,22 +1,36 @@
-# CTF progress
+# Progress
 
-Started learning CTF on 2026-12-24. This log records completed work only; the next actions live in the [learning plan](PLAN.md).
+Completed work only. For what comes next, see **[my next step](PLAN.md#next-step)**.
 
-## Completed
+[Overview](README.md) · [Full plan](PLAN.md)
+
+## Summary
+
+As of 2026-12-30:
+
+| Area | Done | Target | Details |
+|---|---|---|---|
+| Bandit | Levels 0 to 10 | Level 15 | [Notes](overthewire/bandit/README.md) |
+| General Skills | 0 | 2 | [Notes](cylab-academy/general-skills/README.md) |
+| Web Exploitation | 0 | 4 | [Notes](cylab-academy/web-exploitation/README.md) |
+| Forensics | 0 | 4 | [Notes](cylab-academy/forensics/README.md) |
+| Cryptography | 0 | 2 | [Notes](cylab-academy/cryptography/README.md) |
+| Reverse Engineering | 0 | 1 | [Notes](cylab-academy/reverse-engineering/README.md) |
+| Binary Exploitation | 0 | 1 | [Notes](cylab-academy/binary-exploitation/README.md) |
+| Live events | 0 | 1 | [Notes](events/) |
+| Write-ups | 0 | 5 | [Template](writeups/TEMPLATE.md) |
+
+## Log
+
+Newest first.
 
 | Date | Platform | What I completed | What I learned |
 |---|---|---|---|
-| 2026-12-24 | [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) | Started Bandit and completed levels 1–5. | Handling awkward and hidden filenames; identifying file types; searching by file size and permissions. |
-| 2026-12-30 | [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) | Completed levels 0–10. | System-wide file searches; searching text; sorting and finding unique lines; extracting readable strings; decoding Base64. |
+| 2026-12-30 | [Bandit](overthewire/bandit/README.md) | Levels 0 to 10 complete | Searching the whole system, searching text, sorting and finding unique lines, extracting readable strings, decoding Base64 |
+| 2026-12-24 | [Bandit](overthewire/bandit/README.md) | Levels 1 to 5 | Awkward and hidden filenames, identifying file types, finding files by size and permissions |
 
-The [Bandit notes](overthewire/bandit/README.md) list each completed level's concept and tool. They intentionally omit passwords and solution commands.
+To add a row, copy this line to the top of the table:
 
-## Current checkpoint
-
-- **Next:** Bandit level 11, then continue through level 15.
-- **CyLab Security Academy:** no challenges recorded yet. See the [plan](PLAN.md) for the first challenges.
-- **Live events:** no participation recorded. I did not participate in [idktheCTF 2026](events/idktheCTF-2026/README.md); [UofTCTF 2027](events/uoftctf-2027/README.md) is planned.
-
-## Update routine
-
-After each session, add the date, challenge or level, what was completed, and the concept learned. Update the [plan](PLAN.md) only when a task is actually complete. Keep flags, passwords, and restricted solution details private.
+```
+| YYYY-MM-DD | Platform | Challenge or level | Concept, in my own words |
+```

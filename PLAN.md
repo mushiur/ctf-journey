@@ -1,60 +1,77 @@
-# CTF learning plan
+# Learning plan
 
-**Goal:** build practical CTF skills from beginner level to support future cybersecurity PhD applications. Keep the record honest: log only work actually completed and describe what you learned, not just which flags you obtained.
+**Goal:** build practical CTF skills from beginner level to support cybersecurity PhD applications.
 
-## Start here
+[Overview](README.md) · [Progress log](PROGRESS.md)
 
-**Next challenge: OverTheWire Bandit level 11.** Work independently first; the focus is recognizing and reversing ROT13. Then continue through levels 12–15.
+## Next step
 
-- [Open Bandit](https://overthewire.org/wargames/bandit/)
-- [Bandit concepts logged so far](overthewire/bandit/README.md)
-- [Generic Linux command reference](cheatsheets/linux-basics.md)
+**➡️ Solve Bandit level 11: [open the challenge](https://overthewire.org/wargames/bandit/bandit12.html)**
 
-## How to work each challenge
+(OverTheWire names each page after the level you are trying to reach, so level 11 is on the "Level 12" page.)
 
-1. Read the challenge carefully and restate the goal in your own words.
-2. Spend 30 minutes exploring. Write down what you tried, what happened, and what you think that means.
-3. If stuck, consult the platform's permitted hints or relevant documentation. Close the reference and reproduce the reasoning yourself.
-4. After solving, explain the idea from memory in a few sentences. Add the date and concept to [PROGRESS.md](PROGRESS.md).
-5. Keep passwords, flags, and restricted walkthroughs private. Publish notes only when the platform or event permits it.
+1. Log in as `bandit11` with the password you found in level 10.
+2. Look at the file before reaching for a tool. What still looks normal, and what has changed?
+3. Compare it with level 10. Is this the same kind of encoding?
+4. Try for 30 minutes, then follow [If you are stuck](#if-you-are-stuck).
+5. When it is solved, follow [After every challenge](#after-every-challenge).
 
-**Session target:** aim for five focused sessions per week, about 45–60 minutes each. If a session gets derailed, resume from the last written observation rather than starting over.
+## Roadmap
 
-## Roadmap: 2026-12-30 to 2027-01-24
+Work from top to bottom. The first unticked box is always the next step.
 
-### 1. Finish the Bandit foundation — next
+### Stage 1: Finish the Bandit basics (by 2027-01-03)
 
-- [ ] Solve Bandit levels 11–15.
-- [ ] For each level, record the concept and tool used in the [Bandit notes](overthewire/bandit/README.md), without passwords or solution commands.
-- [ ] Explain the key idea from levels 11–15 without looking at notes.
+| Done | Level | Think about this first |
+|---|---|---|
+| ⬜ | [11](https://overthewire.org/wargames/bandit/bandit12.html) | What changed in the text, and what did not? |
+| ⬜ | [12](https://overthewire.org/wargames/bandit/bandit13.html) | How can you tell what a file really is after each step? |
+| ⬜ | [13](https://overthewire.org/wargames/bandit/bandit14.html) | How can you log in without a password? |
+| ⬜ | [14](https://overthewire.org/wargames/bandit/bandit15.html) | How do you send text to a port? |
+| ⬜ | [15](https://overthewire.org/wargames/bandit/bandit16.html) | What changes when the connection is encrypted? |
 
-### 2. Build breadth with beginner challenges
+**Move on when** you can explain all five levels without looking at your notes.
 
-Use [CyLab Security Academy](https://picoctf.org/) and keep the public record to concepts:
+### Stage 2: One category at a time (2027-01-04 to 2027-01-24)
 
-- [ ] **General Skills:** `binhexa`, then `interencdec`. Record progress in [General Skills](cylab-academy/general-skills/README.md).
-- [ ] **Web Exploitation:** `WebDecode`, `Unminify`, `Cookie Monster Secret Recipe`, then `IntroToBurp`. Record progress in [Web Exploitation](cylab-academy/web-exploitation/README.md).
-- [ ] **Forensics:** `Verify`, `CanYouSee`, `Scan Surprise`, then `Secret of the Polyglot`. Record progress in [Forensics](cylab-academy/forensics/README.md).
-- [ ] **Cryptography:** `hashcrack`, then `EVEN RSA CAN BE BROKEN???`. Record progress in [Cryptography](cylab-academy/cryptography/README.md).
-- [ ] **Reverse Engineering:** `Flag Hunters`. Record progress in [Reverse Engineering](cylab-academy/reverse-engineering/README.md).
-- [ ] **Binary Exploitation:** try `PIE TIME` after the other categories; treat it as a stretch goal. Record progress in [Binary Exploitation](cylab-academy/binary-exploitation/README.md).
+Search for each name in the [CyLab challenge library](https://learn.cylabacademy.org/library) ([log in](https://learn.cylabacademy.org/login) first).
 
-**Checkpoint by 2027-01-24:** solve at least one challenge in each of the six categories; aim for about 15 beginner challenges overall. If time is tight, prioritize one challenge per category and write-ups over the stretch goal.
+| Order | Category | Challenges | Log it in |
+|---|---|---|---|
+| 1 | General Skills | ⬜ binhexa<br>⬜ interencdec | [General Skills](cylab-academy/general-skills/README.md) |
+| 2 | Web Exploitation | ⬜ WebDecode<br>⬜ Unminify<br>⬜ Cookie Monster Secret Recipe<br>⬜ IntroToBurp | [Web Exploitation](cylab-academy/web-exploitation/README.md) |
+| 3 | Forensics | ⬜ Verify<br>⬜ CanYouSee<br>⬜ Scan Surprise<br>⬜ Secret of the Polyglot | [Forensics](cylab-academy/forensics/README.md) |
+| 4 | Cryptography | ⬜ hashcrack<br>⬜ EVEN RSA CAN BE BROKEN??? | [Cryptography](cylab-academy/cryptography/README.md) |
+| 5 | Reverse Engineering | ⬜ Flag Hunters | [Reverse Engineering](cylab-academy/reverse-engineering/README.md) |
+| 6 | Binary Exploitation | ⬜ PIE TIME (the hardest one here) | [Binary Exploitation](cylab-academy/binary-exploitation/README.md) |
 
-### 3. Practice in a live event
+**Target by 2027-01-24:** at least one solve in every category, and all 14 challenges above if you can. If time is short, do one per category first.
 
-- [ ] Participate in [UofTCTF 2027](events/uoftctf-2027/README.md), scheduled for 2027-01-09 to 2027-01-11.
-- [ ] Afterward, record what you actually attempted and learned. Publish event write-ups only after the event and if its rules allow it.
+### Stage 3: Enter a live event
 
-The [idktheCTF 2026 notes](events/idktheCTF-2026/README.md) record that I did not participate; don't count it as an event entry.
+- [ ] Confirm the dates of UofTCTF 2027 on the [official site](https://ctf.uoftctf.org/) or [CTFtime](https://ctftime.org/ctf/1052). The dates in [my event notes](events/uoftctf-2027/README.md) are **not confirmed**: as of 2026-12-30 the official site shows only the 2026 event.
+- [ ] Take part. If it does not run in January, pick another beginner-friendly event from [CTFtime](https://ctftime.org/).
+- [ ] Record what I attempted and learned, even if I solve nothing.
 
-### 4. Demonstrate learning
+### Stage 4: Show what I learned
 
-- [ ] Write five short explanations in your own words, following the [write-up template](writeups/TEMPLATE.md) and respecting each platform's rules.
-- [ ] At the end of each week, update [PROGRESS.md](PROGRESS.md) and choose the next unfinished task.
+- [ ] Write five short explanations in my own words, using the [write-up template](writeups/TEMPLATE.md) and following each platform's rules.
 
-## Progress links
+## How to work
 
-- [Dated progress log](PROGRESS.md)
-- [Repository overview](README.md)
-- [Bandit notes](overthewire/bandit/README.md)
+Aim for five sessions a week, 45 to 60 minutes each.
+
+### If you are stuck
+
+1. Write down what you tried and what happened.
+2. Reread the challenge page. Bandit pages list useful commands and reading material.
+3. Check the [Linux cheat sheet](cheatsheets/linux-basics.md) or run `man <command>`.
+4. Use the platform's own hints, or ask a mentor for a hint rather than the answer.
+5. Once it is solved, close everything and do it again from memory.
+
+### After every challenge
+
+1. Save the password, flag and full solution in the `private/` folder on your PC only.
+2. Add the concept and tool to the [Bandit notes](overthewire/bandit/README.md) or the CyLab category page.
+3. Add a row to the [progress log](PROGRESS.md#log).
+4. Change ⬜ to ✅ in this plan, and update [Next step](#next-step).
