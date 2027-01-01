@@ -49,7 +49,11 @@ Search for each name in the [CyLab challenge library](https://learn.cylabacademy
 
 ### Stage 3: Enter a live event
 
-- [ ] Confirm the dates of UofTCTF 2027 on the [official site](https://ctf.uoftctf.org/) or [CTFtime](https://ctftime.org/ctf/1052). The dates in [my event notes](events/uoftctf-2027/README.md) are **not confirmed**: as of 2026-12-30 the official site shows only the 2026 event.
+UofTCTF 2027 is listed on [CTFtime](https://ctftime.org/event/3508) for **2027-01-09 00:00 UTC to 2027-01-11 00:00 UTC**, during Stage 2. As of 2027-01-01 the official site still shows only the 2026 event. See [my event notes](events/uoftctf-2027/README.md).
+
+**No AI help during the event:** CTFtime says "LLM assistance will not be allowed."
+
+- [ ] Check the [official site](https://ctf.uoftctf.org/) by 2027-01-07 to confirm the dates, rules and registration.
 - [ ] Take part. If it does not run in January, pick another beginner-friendly event from [CTFtime](https://ctftime.org/).
 - [ ] Record what I attempted and learned, even if I solve nothing.
 
