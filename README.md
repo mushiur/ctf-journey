@@ -1,9 +1,9 @@
 # 🚩 CTF Journey
 
 [![Bandit](https://img.shields.io/badge/Bandit-levels_0--10_done-brightgreen)](overthewire/bandit/README.md)
-[![CyLab](https://img.shields.io/badge/CyLab-2_of_14-brightgreen)](cylab-academy/)
+[![CyLab](https://img.shields.io/badge/CyLab-3_of_14-brightgreen)](cylab-academy/)
 [![Live events](https://img.shields.io/badge/Live_events-0-lightgrey)](events/)
-[![Next](https://img.shields.io/badge/Next-Verify-blue)](PLAN.md#next-step)
+[![Next](https://img.shields.io/badge/Next-interencdec-blue)](PLAN.md#next-step)
 
 My public log of learning Capture the Flag (CTF) from scratch. I started on 2026-12-24 as a beginner.
 
@@ -25,7 +25,7 @@ As of 2027-01-02:
 | Track | Progress | Done | Notes |
 |---|---|---|---|
 | [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) | `███████░░░` | 11 of 16 levels (0 to 15) | [Open](overthewire/bandit/README.md) |
-| [CyLab Security Academy](https://cylabacademy.org/) | `█░░░░░░░░░` | 2 of 14 challenges | [Open](cylab-academy/) |
+| [CyLab Security Academy](https://cylabacademy.org/) | `██░░░░░░░░` | 3 of 14 challenges | [Open](cylab-academy/) |
 | Live events | `░░░░░░░░░░` | 0 of 1 | [Open](events/) |
 | Write-ups | `░░░░░░░░░░` | 0 of 5 | [Template](writeups/TEMPLATE.md) |
 
@@ -66,6 +66,7 @@ Click a section to open it.
 | Decoding Base64 | `base64` | [Examples](cheatsheets/linux-basics.md#decode-base64) |
 | Binary operations and hexadecimal | Binary and hex arithmetic | [Notes](cylab-academy/general-skills/binary-operations.md) |
 | Inspecting what a web page sends | Browser developer tools | [Notes](cylab-academy/web-exploitation/client-side-data.md) |
+| Checking file integrity | SHA-256 hashes | [Notes](cylab-academy/forensics/file-integrity.md) |
 
 </details>
 
@@ -78,7 +79,7 @@ Click a section to open it.
 |---|---|---|
 | [General Skills](cylab-academy/general-skills/README.md) | 1 | 2 |
 | [Web Exploitation](cylab-academy/web-exploitation/README.md) | 1 | 4 |
-| [Forensics](cylab-academy/forensics/README.md) | 0 | 4 |
+| [Forensics](cylab-academy/forensics/README.md) | 1 | 4 |
 | [Cryptography](cylab-academy/cryptography/README.md) | 0 | 2 |
 | [Reverse Engineering](cylab-academy/reverse-engineering/README.md) | 0 | 1 |
 | [Binary Exploitation](cylab-academy/binary-exploitation/README.md) | 0 | 1 |
