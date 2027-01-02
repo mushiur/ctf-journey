@@ -6,10 +6,10 @@
 
 ## Next step
 
-**➡️ Solve interencdec (General Skills): [open the challenge library](https://learn.cylabacademy.org/library)**
+**➡️ Solve hashcrack (Cryptography): [open the challenge library](https://learn.cylabacademy.org/library)**
 
-1. [Log in](https://learn.cylabacademy.org/login) and search for `interencdec`.
-2. Think first: how can you recognise an encoding from the characters it uses?
+1. [Log in](https://learn.cylabacademy.org/login) and search for `hashcrack`.
+2. Think first: if a hash cannot be reversed, how can a weak password still be found from it?
 3. Try for 30 minutes, then follow [If you are stuck](#if-you-are-stuck).
 4. When it is solved, follow [After every challenge](#after-every-challenge).
 
@@ -37,7 +37,7 @@ Search for each name in the [CyLab challenge library](https://learn.cylabacademy
 
 | Order | Category | Challenges | Log it in |
 |---|---|---|---|
-| 1 | General Skills | ✅ binhexa<br>⬜ interencdec | [General Skills](cylab-academy/general-skills/README.md) |
+| 1 | General Skills | ✅ binhexa<br>✅ interencdec | [General Skills](cylab-academy/general-skills/README.md) |
 | 2 | Web Exploitation | ✅ WebDecode<br>⬜ Unminify<br>⬜ Cookie Monster Secret Recipe<br>⬜ IntroToBurp | [Web Exploitation](cylab-academy/web-exploitation/README.md) |
 | 3 | Forensics | ✅ Verify<br>⬜ CanYouSee<br>⬜ Scan Surprise<br>⬜ Secret of the Polyglot | [Forensics](cylab-academy/forensics/README.md) |
 | 4 | Cryptography | ⬜ hashcrack<br>⬜ EVEN RSA CAN BE BROKEN??? | [Cryptography](cylab-academy/cryptography/README.md) |

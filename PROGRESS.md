@@ -11,7 +11,7 @@ As of 2027-01-02:
 | Area | Done | Target | Details |
 |---|---|---|---|
 | Bandit | Levels 0 to 10 | Level 15 | [Notes](overthewire/bandit/README.md) |
-| General Skills | 1 | 2 | [Notes](cylab-academy/general-skills/README.md) |
+| General Skills | 2 | 2 | [Notes](cylab-academy/general-skills/README.md) |
 | Web Exploitation | 1 | 4 | [Notes](cylab-academy/web-exploitation/README.md) |
 | Forensics | 1 | 4 | [Notes](cylab-academy/forensics/README.md) |
 | Cryptography | 0 | 2 | [Notes](cylab-academy/cryptography/README.md) |
@@ -26,6 +26,7 @@ Newest first.
 
 | Date | Platform | What I completed | What I learned |
 |---|---|---|---|
+| 2027-01-02 | [CyLab](cylab-academy/general-skills/README.md) | interencdec (General Skills) | Recognising an encoding from its characters, and why simple ciphers are weak: [notes](cylab-academy/general-skills/encodings-and-simple-ciphers.md) |
 | 2027-01-02 | [CyLab](cylab-academy/forensics/README.md) | Verify (Forensics) | A hash identifies a file by its contents, and is only as trustworthy as its source: [notes](cylab-academy/forensics/file-integrity.md) |
 | 2027-01-02 | [CyLab](cylab-academy/web-exploitation/README.md) | WebDecode (Web Exploitation) | Users can read everything a site sends to the browser, and encoding is not encryption: [notes](cylab-academy/web-exploitation/client-side-data.md) |
 | 2027-01-02 | [CyLab](cylab-academy/general-skills/README.md) | binhexa (General Skills) | Binary addition and multiplication, AND, OR, bit shifts, converting binary to hex: [notes](cylab-academy/general-skills/binary-operations.md) |
