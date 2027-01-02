@@ -6,21 +6,20 @@
 
 ## Next step
 
-**➡️ Solve Bandit level 11: [open the challenge](https://overthewire.org/wargames/bandit/bandit12.html)**
+**➡️ Solve WebDecode (Web Exploitation): [open the challenge library](https://learn.cylabacademy.org/library)**
 
-(OverTheWire names each page after the level you are trying to reach, so level 11 is on the "Level 12" page.)
+1. [Log in](https://learn.cylabacademy.org/login) and search for `WebDecode`.
+2. Think first: what does a web page send to the browser that is not visible on the screen?
+3. Try for 30 minutes, then follow [If you are stuck](#if-you-are-stuck).
+4. When it is solved, follow [After every challenge](#after-every-challenge).
 
-1. Log in as `bandit11` with the password you found in level 10.
-2. Look at the file before reaching for a tool. What still looks normal, and what has changed?
-3. Compare it with level 10. Is this the same kind of encoding?
-4. Try for 30 minutes, then follow [If you are stuck](#if-you-are-stuck).
-5. When it is solved, follow [After every challenge](#after-every-challenge).
+Bandit is paused for now. I will return to level 11 later.
 
 ## Roadmap
 
-Work from top to bottom. The first unticked box is always the next step.
+Work from top to bottom. The first unticked box is the next step, except while a stage is paused.
 
-### Stage 1: Finish the Bandit basics (by 2027-01-03)
+### Stage 1: Finish the Bandit basics (paused)
 
 | Done | Level | Think about this first |
 |---|---|---|
@@ -38,7 +37,7 @@ Search for each name in the [CyLab challenge library](https://learn.cylabacademy
 
 | Order | Category | Challenges | Log it in |
 |---|---|---|---|
-| 1 | General Skills | ⬜ binhexa<br>⬜ interencdec | [General Skills](cylab-academy/general-skills/README.md) |
+| 1 | General Skills | ✅ binhexa<br>⬜ interencdec | [General Skills](cylab-academy/general-skills/README.md) |
 | 2 | Web Exploitation | ⬜ WebDecode<br>⬜ Unminify<br>⬜ Cookie Monster Secret Recipe<br>⬜ IntroToBurp | [Web Exploitation](cylab-academy/web-exploitation/README.md) |
 | 3 | Forensics | ⬜ Verify<br>⬜ CanYouSee<br>⬜ Scan Surprise<br>⬜ Secret of the Polyglot | [Forensics](cylab-academy/forensics/README.md) |
 | 4 | Cryptography | ⬜ hashcrack<br>⬜ EVEN RSA CAN BE BROKEN??? | [Cryptography](cylab-academy/cryptography/README.md) |

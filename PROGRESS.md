@@ -6,12 +6,12 @@ Completed work only. For what comes next, see **[my next step](PLAN.md#next-step
 
 ## Summary
 
-As of 2026-12-30:
+As of 2027-01-02:
 
 | Area | Done | Target | Details |
 |---|---|---|---|
 | Bandit | Levels 0 to 10 | Level 15 | [Notes](overthewire/bandit/README.md) |
-| General Skills | 0 | 2 | [Notes](cylab-academy/general-skills/README.md) |
+| General Skills | 1 | 2 | [Notes](cylab-academy/general-skills/README.md) |
 | Web Exploitation | 0 | 4 | [Notes](cylab-academy/web-exploitation/README.md) |
 | Forensics | 0 | 4 | [Notes](cylab-academy/forensics/README.md) |
 | Cryptography | 0 | 2 | [Notes](cylab-academy/cryptography/README.md) |
@@ -26,6 +26,7 @@ Newest first.
 
 | Date | Platform | What I completed | What I learned |
 |---|---|---|---|
+| 2027-01-02 | [CyLab](cylab-academy/general-skills/README.md) | binhexa (General Skills) | Binary addition and multiplication, AND, OR, bit shifts, converting binary to hex: [notes](cylab-academy/general-skills/binary-operations.md) |
 | 2026-12-30 | [Bandit](overthewire/bandit/README.md) | Levels 0 to 10 complete | Searching the whole system, searching text, sorting and finding unique lines, extracting readable strings, decoding Base64 |
 | 2026-12-24 | [Bandit](overthewire/bandit/README.md) | Levels 1 to 5 | Awkward and hidden filenames, identifying file types, finding files by size and permissions |
 

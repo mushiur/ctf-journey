@@ -4,3 +4,4 @@ Solved challenges on CyLab Security Academy (formerly picoCTF). Concepts only: n
 
 | Challenge | Date solved | Concept learned |
 |---|---|---|
+| binhexa | 2027-01-02 | Binary arithmetic, AND, OR, bit shifts and hexadecimal: [detailed notes](binary-operations.md) |

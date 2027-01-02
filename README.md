@@ -1,9 +1,9 @@
 # 🚩 CTF Journey
 
 [![Bandit](https://img.shields.io/badge/Bandit-levels_0--10_done-brightgreen)](overthewire/bandit/README.md)
-[![CyLab](https://img.shields.io/badge/CyLab-0_of_14-lightgrey)](cylab-academy/)
+[![CyLab](https://img.shields.io/badge/CyLab-1_of_14-brightgreen)](cylab-academy/)
 [![Live events](https://img.shields.io/badge/Live_events-0-lightgrey)](events/)
-[![Next](https://img.shields.io/badge/Next-Bandit_level_11-blue)](PLAN.md#next-step)
+[![Next](https://img.shields.io/badge/Next-WebDecode-blue)](PLAN.md#next-step)
 
 My public log of learning Capture the Flag (CTF) from scratch. I started on 2026-12-24 as a beginner.
 
@@ -20,12 +20,12 @@ My public log of learning Capture the Flag (CTF) from scratch. I started on 2026
 
 ## Where I am
 
-As of 2026-12-30:
+As of 2027-01-02:
 
 | Track | Progress | Done | Notes |
 |---|---|---|---|
 | [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) | `███████░░░` | 11 of 16 levels (0 to 15) | [Open](overthewire/bandit/README.md) |
-| [CyLab Security Academy](https://cylabacademy.org/) | `░░░░░░░░░░` | 0 of 14 challenges | [Open](cylab-academy/) |
+| [CyLab Security Academy](https://cylabacademy.org/) | `█░░░░░░░░░` | 1 of 14 challenges | [Open](cylab-academy/) |
 | Live events | `░░░░░░░░░░` | 0 of 1 | [Open](events/) |
 | Write-ups | `░░░░░░░░░░` | 0 of 5 | [Template](writeups/TEMPLATE.md) |
 
@@ -35,14 +35,14 @@ The totals are the targets in [my plan](PLAN.md). CyLab Security Academy was for
 
 ```mermaid
 flowchart LR
-    A["Bandit 0 to 10<br/>Done"] --> B["Bandit 11 to 15<br/>Next"]
-    B --> C["CyLab<br/>6 categories"]
+    A["Bandit 0 to 10<br/>Done"] --> B["Bandit 11 to 15<br/>Paused"]
+    B --> C["CyLab<br/>6 categories<br/>Next"]
     C --> D["Live event"]
     D --> E["5 write-ups"]
     classDef done fill:#2da44e,color:#ffffff,stroke:#1a7f37
     classDef next fill:#0969da,color:#ffffff,stroke:#0550ae
     class A done
-    class B next
+    class C next
 ```
 
 ## Explore
@@ -64,6 +64,7 @@ Click a section to open it.
 | Finding unique lines | `sort`, `uniq` | [Examples](cheatsheets/linux-basics.md#find-unique-lines-with-sort-and-uniq) |
 | Extracting readable text from binary data | `strings` | [Examples](cheatsheets/linux-basics.md#extract-readable-text-with-strings) |
 | Decoding Base64 | `base64` | [Examples](cheatsheets/linux-basics.md#decode-base64) |
+| Binary operations and hexadecimal | Binary and hex arithmetic | [Notes](cylab-academy/general-skills/binary-operations.md) |
 
 </details>
 
@@ -74,7 +75,7 @@ Click a section to open it.
 
 | Category | Solved | Planned |
 |---|---|---|
-| [General Skills](cylab-academy/general-skills/README.md) | 0 | 2 |
+| [General Skills](cylab-academy/general-skills/README.md) | 1 | 2 |
 | [Web Exploitation](cylab-academy/web-exploitation/README.md) | 0 | 4 |
 | [Forensics](cylab-academy/forensics/README.md) | 0 | 4 |
 | [Cryptography](cylab-academy/cryptography/README.md) | 0 | 2 |
