@@ -6,10 +6,10 @@
 
 ## Next step
 
-**➡️ Solve WebDecode (Web Exploitation): [open the challenge library](https://learn.cylabacademy.org/library)**
+**➡️ Solve Verify (Forensics): [open the challenge library](https://learn.cylabacademy.org/library)**
 
-1. [Log in](https://learn.cylabacademy.org/login) and search for `WebDecode`.
-2. Think first: what does a web page send to the browser that is not visible on the screen?
+1. [Log in](https://learn.cylabacademy.org/login) and search for `Verify`.
+2. Think first: how can you prove that a file is exactly the one you were meant to get?
 3. Try for 30 minutes, then follow [If you are stuck](#if-you-are-stuck).
 4. When it is solved, follow [After every challenge](#after-every-challenge).
 
@@ -38,7 +38,7 @@ Search for each name in the [CyLab challenge library](https://learn.cylabacademy
 | Order | Category | Challenges | Log it in |
 |---|---|---|---|
 | 1 | General Skills | ✅ binhexa<br>⬜ interencdec | [General Skills](cylab-academy/general-skills/README.md) |
-| 2 | Web Exploitation | ⬜ WebDecode<br>⬜ Unminify<br>⬜ Cookie Monster Secret Recipe<br>⬜ IntroToBurp | [Web Exploitation](cylab-academy/web-exploitation/README.md) |
+| 2 | Web Exploitation | ✅ WebDecode<br>⬜ Unminify<br>⬜ Cookie Monster Secret Recipe<br>⬜ IntroToBurp | [Web Exploitation](cylab-academy/web-exploitation/README.md) |
 | 3 | Forensics | ⬜ Verify<br>⬜ CanYouSee<br>⬜ Scan Surprise<br>⬜ Secret of the Polyglot | [Forensics](cylab-academy/forensics/README.md) |
 | 4 | Cryptography | ⬜ hashcrack<br>⬜ EVEN RSA CAN BE BROKEN??? | [Cryptography](cylab-academy/cryptography/README.md) |
 | 5 | Reverse Engineering | ⬜ Flag Hunters | [Reverse Engineering](cylab-academy/reverse-engineering/README.md) |
