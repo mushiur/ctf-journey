@@ -15,6 +15,8 @@ A hash function such as SHA-256 turns any amount of data into a short value of f
 | `hello` | `5891b5b522d5df08...` |
 | `hello!` | `c8a31cb076b21999...` |
 
+I made these with `echo "hello" | sha256sum`. `echo` adds a line break, which is part of the contents, so hashing `hello` without it gives a different result.
+
 The hash depends only on the contents. Renaming a file does not change it.
 
 ### Checking a file
